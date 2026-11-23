@@ -1,6 +1,6 @@
 # Sand, a Cell, then glass
 
-Use your [starter line](https://github.com/LatroX-dev/ReMatter/wiki/Getting-started), its **64k Matter Cell in the Drive**, a fueled Crystal Generator and **one sand**.
+Use your [starter line](https://github.com/LatroX-dev/ReMatter/wiki/Getting-started), its **4M Matter Cell in the Drive**, a fueled Crystal Generator and **one sand**.
 
 ## 1. Load the Decomposer
 

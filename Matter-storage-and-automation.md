@@ -2,7 +2,7 @@
 
 Your [sand-to-glass starter line](https://github.com/LatroX-dev/ReMatter/wiki/Your-first-glass) already uses a **Matter Drive**. Add item transport for continuous production, then more Drives when you need capacity. Each Drive holds up to six individually removable Cells in two columns of three. Its populated front bays match the Contents slots, and connected machines share all readable Cells.
 
-![The Matter Terminal lists stock by substance and phase.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/c0e8fb5eaf68a1828e5d2aaa0b77a74eabe50bd1/artwork/listing/screenshots/matter-terminal-stock.jpg)
+![The Matter Terminal lists stock by substance and phase.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/1492388384494874d341a90705b4e450abac0c73/artwork/listing/screenshots/matter-terminal-stock.jpg)
 
 Attach transport to the sides, back or bottom. Device fronts and open machine tops never connect. A sealed device's top starts **Disabled**. Enable it in **Settings → Sides** when needed. Disabled faces are plain casing, with no socket. The side diagram labels each face and shows its role. Left-click cycles forward. Right-click or Shift-click cycles backward. Energy Cubes are the exception with six configurable faces. A Matter Terminal connects only at its back. Industrial controllers use separate Machine Ports.
 
@@ -58,11 +58,19 @@ Primal Cells also retain their inventory gesture for loading Shards or ore and m
 
 ## Larger Cells
 
-A 64k Cell holds **64,000 units** and uses a Matrix Crystal and a Control Circuit. A 256k Cell holds **256,000 units** and uses a Matrix Cluster, a Control Circuit and two Ender Conductors. A 1M Cell holds **1,000,000 units** and uses four Clusters, an Optical Circuit, a Diamond Lattice, an Ender Conductor and a Netherite Sheath. A 4M Cell holds **4,000,000 units** and combines a Mint Matrix Crystal, a Cluster, two Optical Circuits, two Ender Conductors, a Diamond Lattice and a Netherite Sheath. A **Void Matter Cell** accepts whitelisted substance overflow and safely discards excess amounts once full.
+Ordinary Matter Cells hold **64× more matter** to match AE2 (`1k`/`4k`/`16k`/`64k`) and Refined Storage (`4k`/`16k`/`64k`/`256k`) storage ratios while keeping `1,000 u = 1 ingot / 1 bucket`:
+
+- **4M Matter Cell** (`4,000,000 u` = 4,000 ingots/buckets): Matrix Crystal, Control Circuit and Cell Housing.
+- **16M Matter Cell** (`16,000,000 u` = 16,000 ingots/buckets): Matrix Cluster, Control Circuit, two Rhevon Ingots and Cell Housing.
+- **64M Matter Cell** (`64,000,000 u` = 64,000 ingots/buckets): two Matrix Clusters, Optical Circuit, Diamond Lattice, Ender Conductor and Cell Housing.
+- **256M Matter Cell** (`256,000,000 u` = 256,000 ingots/buckets; `1,536,000,000 u` per 6-bay Drive): Mint Matrix Crystal, four Matrix Clusters, two Optical Circuits, two Ender Conductors, Diamond Lattice, Netherite Sheath and Cell Housing.
+- **Void Matter Cell**: accepts whitelisted substance overflow and safely discards excess amounts once full.
+
+*(Existing `64k`/`256k`/`1M` Matter Cells from earlier worlds migrate automatically to `4M`/`16M`/`64M` via NeoForge item aliases without losing contents or partitions.)*
 
 A Cluster combines four Crystals with Rhedon, Virel, Structural Bars and Matrix Blend. An Optical Circuit uses Lumivex, glass, a Control Circuit and Diamond Lattices. Each Cell also needs a separately crafted Cell Housing.
 
-Recipes for [Matrix Cluster](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#matrix-cluster), [Optical Circuit](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#optical-circuit), [256k Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#256k-matter-cell), [1M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#1m-matter-cell), [4M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#4m-matter-cell), [Void Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#void-matter-cell).
+Recipes for [Matrix Cluster](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#matrix-cluster), [Optical Circuit](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#optical-circuit), [4M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#4m-matter-cell), [16M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#16m-matter-cell), [64M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#64m-matter-cell), [256M Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#256m-matter-cell), [Void Matter Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#void-matter-cell).
 
 Every Cell supports up to **512 substance/phase pairs**. Solids, liquids and gases share its space. Water and water vapor are different types.
 

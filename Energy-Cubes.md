@@ -20,4 +20,8 @@ Craft a **Portable Energy Cell** (8,000,000 FE, 16,384 FE/t) to power a Wireless
 
 Recipe for [Portable Energy Cell](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#portable-energy-cell).
 
-Moving a cube preserves its stored energy, side settings and docked items. Unreadable contents remain protected. Each tier is crafted independently, so crafting a larger cube does not consume an energy-filled smaller cube.
+All three Energy Cubes, the Portable Energy Cell and the Wireless Matter Terminal share the **Energy Core** building block. Higher Energy Cube tiers upgrade the previous tier directly (`Energy Cube` → `Reinforced Energy Cube` → `Resonant Energy Cube`), transferring exact stored FE, configured side modes and docked Charge/Discharge items safely.
+
+Recipe for [Energy Core](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#energy-core).
+
+Moving or upgrading a cube preserves its stored energy, side settings and docked items. Unreadable contents remain protected.

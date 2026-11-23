@@ -2,7 +2,7 @@
 
 Connect a **Chemical Processor** to your Matter Drive, install a readable Cell and provide external FE. Choose electrolysis, reactions, separation, heating, cooling or Air Separation in its recipe list. The **Chemical Reactor** runs the same chemical processes in an expandable chamber. The list shows every input, output, FE and duration before you start.
 
-![The Atmospheric Collector with an open intake.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/c0e8fb5eaf68a1828e5d2aaa0b77a74eabe50bd1/artwork/listing/screenshots/atmospheric-collector.jpg)
+![The Atmospheric Collector with an open intake.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/1492388384494874d341a90705b4e450abac0c73/artwork/listing/screenshots/atmospheric-collector.jpg)
 
 | Left | Middle | Right |
 | --- | --- | --- |

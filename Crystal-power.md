@@ -10,8 +10,8 @@ The default and ReForging integration profiles allow the base Matrix Crystal and
 
 | Generator | Generation | Energy per permitted crystal |
 | --- | --- | --- |
-| Crystal Generator | 64 FE/t | 768 to 2,816 FE |
-| Industrial Crystal Generator | 256 FE/t | 768 to 2,816 FE |
+| Crystal Generator | 128 FE/t | 768 to 2,816 FE |
+| Industrial Crystal Generator | 512 FE/t | 768 to 2,816 FE |
 
 Insert permitted fuel and connect an enabled power output. The industrial generator burns each crystal faster while recovering the same total FE. Other FE sources remain usable.
 

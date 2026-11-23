@@ -2,7 +2,7 @@
 
 The Decomposer recovers the supported constituents of its input. The Synthesizer uses stored ingredients to make an explicitly allowed material. Neither machine creates missing ingredients.
 
-![The Decomposer shows the material recovered from diorite.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/c0e8fb5eaf68a1828e5d2aaa0b77a74eabe50bd1/artwork/listing/screenshots/decomposing-diorite.jpg)
+![The Decomposer shows the material recovered from diorite.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/1492388384494874d341a90705b4e450abac0c73/artwork/listing/screenshots/decomposing-diorite.jpg)
 
 ## Why a Crystal?
 

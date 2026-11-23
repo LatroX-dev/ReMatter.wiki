@@ -2,7 +2,7 @@
 
 A Chemical Reactor joins its crystal fittings into one shared reaction field. Fit at least one **Field Stabilizer** and one **Reaction Focus**.
 
-![The working chamber of a Chemical Reactor.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/c0e8fb5eaf68a1828e5d2aaa0b77a74eabe50bd1/artwork/listing/screenshots/chemical-reactor-detail.jpg)
+![The working chamber of a Chemical Reactor.](https://raw.githubusercontent.com/LatroX-dev/ReMatter/1492388384494874d341a90705b4e450abac0c73/artwork/listing/screenshots/chemical-reactor-detail.jpg)
 
 ## Fit the floor and crown
 

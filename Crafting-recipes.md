@@ -1,14 +1,14 @@
 Use these grids at a crafting table. Each cell lists one ingredient. Leave spaces marked with a dash empty. The output count is per craft.
 
-## 1M Matter Cell
+## 16M Matter Cell
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Matrix Cluster | Optical Circuit | Matrix Cluster |
-| Diamond Lattice | Cell Housing | Ender Conductor |
-| Matrix Cluster | Netherite Sheath | Matrix Cluster |
+| — | Control Circuit | — |
+| Rhevon Ingot | Matrix Cluster | Rhevon Ingot |
+| — | Cell Housing | — |
 
-Produces 1 × 1M Matter Cell.
+Produces 1 × 16M Matter Cell.
 
 ## 1M Primal Cell
 
@@ -20,27 +20,17 @@ Produces 1 × 1M Matter Cell.
 
 Produces 1 × 1M Primal Cell.
 
-## 256k Matter Cell
-
-| Left | Center | Right |
-| --- | --- | --- |
-| — | Control Circuit | — |
-| Ender Conductor | Matrix Cluster | Ender Conductor |
-| — | Cell Housing | — |
-
-Produces 1 × 256k Matter Cell.
-
-## 4M Matter Cell
+## 256M Matter Cell
 
 | Left | Center | Right |
 | --- | --- | --- |
 | Optical Circuit | Mint Matrix Crystal | Optical Circuit |
-| Diamond Lattice | Cell Housing | Netherite Sheath |
-| Ender Conductor | Matrix Cluster | Ender Conductor |
+| Matrix Cluster | Cell Housing | Matrix Cluster |
+| Ender Conductor | Netherite Sheath | Ender Conductor |
 
-Produces 1 × 4M Matter Cell.
+Produces 1 × 256M Matter Cell.
 
-## 64k Matter Cell
+## 4M Matter Cell
 
 | Left | Center | Right |
 | --- | --- | --- |
@@ -48,13 +38,23 @@ Produces 1 × 4M Matter Cell.
 | Matrix Crystal | — | — |
 | Cell Housing | — | — |
 
-Produces 1 × 64k Matter Cell.
+Produces 1 × 4M Matter Cell.
+
+## 64M Matter Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Matrix Cluster | Optical Circuit | Matrix Cluster |
+| Ender Conductor | Cell Housing | Ender Conductor |
+| — | Diamond Lattice | — |
+
+Produces 1 × 64M Matter Cell.
 
 ## Analyzer
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Glass | Diamond Lattice | Glass |
+| Glass | Rhevon Ingot | Glass |
 | Structural Bars | Control Circuit | Structural Bars |
 | Machine Frame | Ice Matrix Crystal | Machine Frame |
 
@@ -64,8 +64,8 @@ Produces 1 × Analyzer.
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Structural Bars | Iron Bars | Structural Bars |
-| Mint Matrix Crystal | Control Circuit | Mint Matrix Crystal |
+| Structural Bars | Mint Matrix Crystal | Structural Bars |
+| Iron Bars | Control Circuit | Iron Bars |
 | Structural Bars | Machine Frame | Structural Bars |
 
 Produces 1 × Atmospheric Collector.
@@ -120,6 +120,16 @@ Produces 1 × Chemical Processor.
 
 Produces 1 × Chemical Reactor Controller.
 
+## Configuration Card
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Control Circuit | — |
+| Rhevon Ingot | Structural Bars | Rhevon Ingot |
+| — | Copper Ingot | — |
+
+Produces 1 × Configuration Card.
+
 ## Confluence Basin
 
 | Left | Center | Right |
@@ -145,7 +155,7 @@ Produces 4 × Control Circuit.
 | Left | Center | Right |
 | --- | --- | --- |
 | — | Ember Matrix Crystal | — |
-| Copper Block | Machine Frame | Copper Block |
+| Block of Copper | Machine Frame | Block of Copper |
 | Structural Bars | Control Circuit | Structural Bars |
 
 Produces 1 × Crystal Generator.
@@ -164,19 +174,29 @@ Produces 1 × Decomposer.
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Structural Bars | Virelite Ceramic | Structural Bars |
-| Lumivex Ingot | Diamond Lattice | Lumivex Ingot |
-| Structural Bars | Control Circuit | Structural Bars |
+| Structural Bars | Rhevon Ingot | Structural Bars |
+| Virelite Ceramic | Control Circuit | Virelite Ceramic |
+| Structural Bars | Rhevon Ingot | Structural Bars |
 
 Produces 1 × Efficiency Upgrade.
+
+## Energy Core
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Copper Ingot | Rhevon Ingot | Copper Ingot |
+| Virelite Ceramic | Ember Matrix Crystal | Virelite Ceramic |
+| Copper Ingot | Rhevon Ingot | Copper Ingot |
+
+Produces 1 × Energy Core.
 
 ## Energy Cube
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Rhevon Ingot | Ember Matrix Crystal | Rhevon Ingot |
+| Rhevon Ingot | Energy Core | Rhevon Ingot |
 | Matter Cable | Machine Frame | Matter Cable |
-| Rhevon Ingot | Virelite Ceramic | Rhevon Ingot |
+| Rhevon Ingot | Energy Core | Rhevon Ingot |
 
 Produces 1 × Energy Cube.
 
@@ -220,6 +240,26 @@ Produces 1 × Hand Preparator.
 
 Produces 1 × Industrial Crystal Generator.
 
+## Industrial Decomposer Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Virelite Ceramic | Reactor Glass |
+| Optical Circuit | Matrix Cluster | Optical Circuit |
+| Netherite Sheath | Copper Matrix Crystal | Netherite Sheath |
+
+Produces 1 × Industrial Decomposer Controller.
+
+## Industrial Synthesizer Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Pressure Module | Reactor Glass |
+| Optical Circuit | Matrix Cluster | Optical Circuit |
+| Netherite Sheath | Leaf Matrix Crystal | Netherite Sheath |
+
+Produces 1 × Industrial Synthesizer Controller.
+
 ## Machine Frame
 
 | Left | Center | Right |
@@ -245,8 +285,8 @@ Produces 2 × Machine Port.
 | Left | Center | Right |
 | --- | --- | --- |
 | Amber Matrix Crystal | Structural Bars | Amber Matrix Crystal |
-| Structural Bars | Control Circuit | Structural Bars |
-| Machine Frame | Control Circuit | Machine Frame |
+| Structural Bars | Ingredient Type': 'Rematter:Empty Machine'} | Structural Bars |
+| Control Circuit | — | Control Circuit |
 
 Produces 1 × Material Preparator.
 
@@ -290,15 +330,35 @@ Produces 12 × Matter Cable.
 
 Produces 1 × Matter Drive.
 
+## Matter Level Emitter
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Redstone Torch | — |
+| Control Circuit | Machine Frame | Control Circuit |
+| Matter Cable | Mint Matrix Crystal | Matter Cable |
+
+Produces 1 × Matter Level Emitter.
+
 ## Matter Terminal
 
 | Left | Center | Right |
 | --- | --- | --- |
 | Glass | Glass | Glass |
-| Ender Conductor | Control Circuit | Ender Conductor |
+| Structural Bars | Control Circuit | Structural Bars |
 | Machine Frame | Mint Matrix Crystal | Machine Frame |
 
 Produces 1 × Matter Terminal.
+
+## Matter Wrench
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Structural Bars | — | Structural Bars |
+| — | Copper Ingot | — |
+| — | Structural Bars | — |
+
+Produces 1 × Matter Wrench.
 
 ## Network Interface
 
@@ -334,9 +394,9 @@ Produces 1 × Phase Filter.
 
 | Left | Center | Right |
 | --- | --- | --- |
-| — | Ember Matrix Crystal | — |
+| Energy Core | Reinforced Matter Cable | Energy Core |
 | Lumivex Ingot | Cell Housing | Lumivex Ingot |
-| Optical Circuit | Reinforced Matter Cable | Optical Circuit |
+| Optical Circuit | — | Optical Circuit |
 
 Produces 1 × Portable Energy Cell.
 
@@ -359,6 +419,16 @@ Produces 1 × Preparation Reactor Controller.
 | Rhevon Ingot | Diamond Lattice | Rhevon Ingot |
 
 Produces 1 × Pressure Module.
+
+## Pressurized Canister
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Copper Ingot | — |
+| Virelite Ceramic | Mint Matrix Crystal | Virelite Ceramic |
+| Rhevon Ingot | Cell Housing | Rhevon Ingot |
+
+Produces 1 × Pressurized Canister.
 
 ## Primal Cell 16k
 
@@ -400,15 +470,6 @@ Produces 1 × Primal Cell 64k.
 
 Produces 1 × Primal Converter.
 
-## ReMatter Guide
-
-| Left | Center | Right |
-| --- | --- | --- |
-| Silith | — | — |
-| Book | — | — |
-
-Produces 1 × ReMatter Guide.
-
 ## Reaction Focus
 
 | Left | Center | Right |
@@ -443,21 +504,31 @@ Produces 4 × Reactor Glass.
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Lumivex Ingot | Ember Matrix Crystal | Lumivex Ingot |
-| Optical Circuit | Machine Frame | Optical Circuit |
-| Ender Conductor | Reinforced Matter Cable | Ender Conductor |
+| Energy Core | Reinforced Matter Cable | Energy Core |
+| Lumivex Ingot | Energy Cube | Lumivex Ingot |
+| Optical Circuit | Ender Conductor | Optical Circuit |
 
-Produces 1 × Reinforced Energy Cube.
+Produces 1 × Reinforced Energy Cube. Preserves stored FE, side settings and Charge/Discharge items from the previous Energy Cube tier.
 
 ## Reinforced Matter Cable
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Matter Cable | Rhevon Ingot | Matter Cable |
-| Virelite Ceramic | Ender Conductor | Virelite Ceramic |
-| Matter Cable | Rhevon Ingot | Matter Cable |
+| Matter Cable | Matter Cable | Matter Cable |
+| Matter Cable | Ender Conductor | Matter Cable |
+| Matter Cable | Matter Cable | Matter Cable |
 
-Produces 4 × Reinforced Matter Cable.
+Produces 8 × Reinforced Matter Cable.
+
+## ReMatter Guide
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Silith | — | — |
+| Book | — | — |
+| — | — | — |
+
+Produces 1 × ReMatter Guide.
 
 ## Resonance Cutter
 
@@ -473,21 +544,21 @@ Produces 1 × Resonance Cutter.
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Netherite Sheath | Ember Matrix Crystal | Netherite Sheath |
-| Diamond Lattice | Machine Frame | Diamond Lattice |
-| Resonant Matter Cable | Matrix Cluster | Resonant Matter Cable |
+| Energy Core | Resonant Matter Cable | Energy Core |
+| Netherite Sheath | Reinforced Energy Cube | Netherite Sheath |
+| Diamond Lattice | Matrix Cluster | Diamond Lattice |
 
-Produces 1 × Resonant Energy Cube.
+Produces 1 × Resonant Energy Cube. Preserves stored FE, side settings and Charge/Discharge items from the previous Energy Cube tier.
 
 ## Resonant Matter Cable
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Reinforced Matter Cable | Lumivex Ingot | Reinforced Matter Cable |
-| Virelite Ceramic | Netherite Sheath | Virelite Ceramic |
-| Reinforced Matter Cable | Lumivex Ingot | Reinforced Matter Cable |
+| Reinforced Matter Cable | Reinforced Matter Cable | Reinforced Matter Cable |
+| Reinforced Matter Cable | Diamond Lattice | Reinforced Matter Cable |
+| Reinforced Matter Cable | Reinforced Matter Cable | Reinforced Matter Cable |
 
-Produces 4 × Resonant Matter Cable.
+Produces 8 × Resonant Matter Cable.
 
 ## Sinter Furnace
 
@@ -499,13 +570,23 @@ Produces 4 × Resonant Matter Cable.
 
 Produces 1 × Sinter Furnace.
 
+## Spectrometer Lens
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Glass Pane | — |
+| Structural Bars | Ice Matrix Crystal | Structural Bars |
+| — | Control Circuit | — |
+
+Produces 1 × Spectrometer Lens.
+
 ## Speed Upgrade
 
 | Left | Center | Right |
 | --- | --- | --- |
-| Structural Bars | Rhedon | Structural Bars |
-| Lumivex Ingot | Diamond Lattice | Lumivex Ingot |
-| Structural Bars | Control Circuit | Structural Bars |
+| Structural Bars | Rhevon Ingot | Structural Bars |
+| Rhedon | Control Circuit | Rhedon |
+| Structural Bars | Rhevon Ingot | Structural Bars |
 
 Produces 1 × Speed Upgrade.
 
@@ -555,6 +636,6 @@ Produces 2 × Wireless Booster.
 | --- | --- | --- |
 | — | Blue Matrix Crystal | — |
 | Ender Conductor | Matter Terminal | Ender Conductor |
-| Optical Circuit | Energy Cube | Optical Circuit |
+| Optical Circuit | Energy Core | Optical Circuit |
 
 Produces 1 × Wireless Matter Terminal.
