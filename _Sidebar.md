@@ -6,11 +6,12 @@
 - [Your first glass](https://github.com/LatroX-dev/ReMatter/wiki/Your-first-glass)
 - [Materials and phases](https://github.com/LatroX-dev/ReMatter/wiki/Materials-and-phases)
 - [Crystal power](https://github.com/LatroX-dev/ReMatter/wiki/Crystal-power)
-- [Energy Cubes](https://github.com/LatroX-dev/ReMatter/wiki/Energy-Cubes)
+- [Energy Cubes and Matrix](https://github.com/LatroX-dev/ReMatter/wiki/Energy-Cubes)
 
 **Production**
 
 - [Production routes](https://github.com/LatroX-dev/ReMatter/wiki/Production-routes)
+- [Ore enrichment and leaching](https://github.com/LatroX-dev/ReMatter/wiki/Ore-enrichment-and-leaching)
 - [Chemical processes](https://github.com/LatroX-dev/ReMatter/wiki/Chemical-processes)
 - [Water and gases](https://github.com/LatroX-dev/ReMatter/wiki/Water-and-gases)
 - [Powders, alloys and ceramic](https://github.com/LatroX-dev/ReMatter/wiki/Powders-alloys-and-ceramic)
@@ -20,12 +21,15 @@
 
 - [Matter storage and automation](https://github.com/LatroX-dev/ReMatter/wiki/Matter-storage-and-automation)
 - [Cable throughput](https://github.com/LatroX-dev/ReMatter/wiki/Cable-throughput)
+- [Matter Cable Relays and Reserves](https://github.com/LatroX-dev/ReMatter/wiki/Matter-Cable-Relays-and-Reserves)
 - [Entangled Links](https://github.com/LatroX-dev/ReMatter/wiki/Entangled-Links)
+- [Chunkloading and Security](https://github.com/LatroX-dev/ReMatter/wiki/Chunkloading-and-Security)
 
 **Industrial machines**
 
 - [Material preparation](https://github.com/LatroX-dev/ReMatter/wiki/Material-preparation)
 - [Chemical Reactor](https://github.com/LatroX-dev/ReMatter/wiki/Chemical-Reactor)
+- [Endgame Reactors](https://github.com/LatroX-dev/ReMatter/wiki/Endgame-Reactors)
 - [Reactor hardware](https://github.com/LatroX-dev/ReMatter/wiki/Reactor-hardware)
 - [Machine upgrades](https://github.com/LatroX-dev/ReMatter/wiki/Machine-upgrades)
 

@@ -20,7 +20,7 @@ Press **Start** on the Decomposer. On the Synthesizer, open **Choose recipe** or
 
 ## Supply power
 
-The Material Preparator, Sinter Furnace and chemistry processors need FE from a Crystal Generator or another power source. Matter Cables forward FE that a generator or energy store pushes into them. Nothing can pull FE out of a cable. The Drive needs no FE. Hover the lightning symbol on a powered machine for its stored FE. The full batch's energy must be stored before progress advances. Every batch fits the 2,400,000 FE buffer, even with four Speed Upgrades.
+The Material Preparator, Sinter Furnace, and chemistry processors need FE from a Crystal Generator or another power source. Matter Cables forward FE that a generator, energy store, or external mod cable pushes into them; nothing can pull FE out through a Matter Cable. Hover the lightning symbol on a powered machine for its stored FE and buffer capacity (`up to 512,000 FE` compact with four Efficiency Upgrades, `up to 2,048,000 FE` industrial). Energy Reactors hold a `waiting_buffer_room` pause automatically if remaining buffer headroom is smaller than one tick's yield before debiting fuel or coolant.
 
 ## Add missing material
 
@@ -32,7 +32,7 @@ For fluids, empty the Decomposer's item input and supply a complete fluid batch.
 
 Hover a substance badge or stock row for its full name, exact quantity, phase, type and stable ID. **Right-click** opens a read-only, scrollable view of its formula, defined phases and element counts. Mixtures show their defined simplified composition. Primal Matter remains separate and stays exclusively in Primal Cells.
 
-With EMI installed and enabled, use its configured **Show recipes** and **Show uses** keys over the substance, or the two link icons in its details. Move focus out of a search field before using viewer shortcuts. Left-click still toggles a stock favourite or Cell filter. Recipe viewing never unlocks research or changes the machine selection.
+With **JEI** (including JEI++), **SEMI (Seasonal EMI)**, or **EMI - Port Forward (PF-EMI)** installed, use their **Show recipes** / **Show uses** keys over any substance row or badge, or click the link icons inside substance details. Move focus out of a search field before pressing viewer hotkeys; left-click still toggles a stock favourite or Cell filter, and recipe viewing never unlocks research.
 
 ## Unknown substances
 
@@ -46,7 +46,11 @@ Collect the Synthesizer's output, make room in its output chest, or drain its ta
 
 ## Check a network or reactor
 
-A network includes only your own machines. Keep its route loaded. It supports up to 64 Drives. Check the [cable tiers](https://github.com/LatroX-dev/ReMatter/wiki/Matter-storage-and-automation) for its total node limit. If the network grows past its weakest cable's limit, cables of that tier are left out and the devices only they reach drop off the network.
+A network obeys **Public / Trusted / Private** security boundaries (`Private` or mismatched `Trusted` networks never bridge across foreign devices, cables, or Entangled Links — see [Chunkloading and Security](https://github.com/LatroX-dev/ReMatter/wiki/Chunkloading-and-Security)). Keep its route loaded using a **Spatial Anchor** or **Anchor Upgrade** (checking your server's chunk quota if an anchor reports **Chunk Limit Reached**), and check any inline **Matter Cable Relay** for Redstone gating, **Power Only** / **Matter Only** channel isolation, **One-Way Diode** orientation, or whitelist/blacklist filters.
+
+A network supports up to `64` Drives; check [Cable throughput](https://github.com/LatroX-dev/ReMatter/wiki/Cable-throughput) for per-tier node caps (`256 / 384 / 512`). For Terminal **Request Batch** errors:
+- **Requires Field / Requires Catalyst (Transmutation):** Ensure a formed **Transmutation Reactor** meets the process's Field requirement and holds a **Particle Resonator** or **Primal Matrix Core** catalyst if required.
+- **Requires Probe Target (Deep-Core):** Place a **Deep-Core Extractor** directly over the matching stratum (deepslate/tuff/bedrock at `y ≤ 0`, 2+ deep water, nether lava, or End open void) in the required dimension.
 
 Industrial chambers have width and depth 3–9. The Preparation Reactor needs at least a **3×4 or 4×3** footprint and a height of **5–9**. Reactors need a height of **4–9**. Use Casing for the edges and corners, and across the entire Reactor floor and roof. The front controller sits one block above the base, away from the edge columns. Use at least two Ports and connect their outward faces.
 

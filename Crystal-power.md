@@ -2,19 +2,19 @@
 
 Build your first Crystal Generator before powering a machine. In the Hand Preparator, mix a plain Matrix Crystal with redstone to make the **Ember Matrix Crystal**. At the crafting table, put the Ember crystal at the top center, a Machine Frame between two copper blocks in the middle, and a Control Circuit between two Structural Bars at the bottom.
 
-Place the side or rear of the generator against an enabled power input. Insert a loose Matrix Crystal as fuel. A plain crystal provides **768 FE**. The Ember crystal built into the generator stays in place. Use Matter Cables when you want to reach more machines.
+Place the side or rear of the generator against an enabled power input. Insert a loose Matrix Crystal as fuel. A plain crystal provides **32,000 FE**. The Ember crystal built into the generator stays in place. Use Matter Cables when you want to reach more machines.
 
 Recipes for [Crystal Generator](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#crystal-generator), [Industrial Crystal Generator](https://github.com/LatroX-dev/ReMatter/wiki/Crafting-recipes#industrial-crystal-generator).
 
-The default and ReForging integration profiles allow the base Matrix Crystal and all eight coloured Matrix Crystals, yielding **768 to 2,816 FE** depending on the pigment tier (`matrix_crystal` 768 FE, Ice 896 FE, Copper 1,024 FE, Amber 1,280 FE, Ember 1,408 FE, Violet 1,792 FE, Blue 2,048 FE, Leaf 2,304 FE, Mint 2,816 FE). Every fuel yield stays strictly below its own synthesis and pigment processing cost.
+The default and ReForging profiles allow the base Matrix Crystal and all eight coloured Matrix Crystals, yielding **32,000 to 640,000 FE** depending on the pigment tier (`matrix_crystal` 32,000 FE, Ice 48,000 FE, Copper 64,000 FE, Amber 96,000 FE, Ember 128,000 FE, Violet 192,000 FE, Blue 256,000 FE, Leaf 384,000 FE, Mint 640,000 FE). Burning destroys the crystal completely with zero matter recovery, and each tier rewards its material and preparation effort.
 
-| Generator | Generation | Energy per permitted crystal |
-| --- | --- | --- |
-| Crystal Generator | 128 FE/t | 768 to 2,816 FE |
-| Industrial Crystal Generator | 512 FE/t | 768 to 2,816 FE |
+| Generator | Generation | Internal buffer | Energy per permitted crystal |
+| --- | ---: | ---: | --- |
+| Crystal Generator | `256 FE/t` | `640,000 FE` | `32,000` to `640,000 FE` |
+| Industrial Crystal Generator | `2,048 FE/t` | `2,560,000 FE` | `32,000` to `640,000 FE` |
 
-Insert permitted fuel and connect an enabled power output. The industrial generator burns each crystal faster while recovering the same total FE. Other FE sources remain usable.
+Insert permitted fuel and connect an enabled power output. The industrial model buys higher rate (`8×`) and buffer headroom while recovering the exact same total FE per crystal. For massive late-game crystal generation (`16,384 FE/t` per Fuel Core), build an [Energy Reactor](https://github.com/LatroX-dev/ReMatter/wiki/Endgame-Reactors#energy-reactor) in **Crystal** fuel mode.
 
-Unspent crystal energy stays separate from the output buffer. Full output pauses and does not take another crystal. Moving or reloading a valid generator preserves that one balance. A fuel reload does not reprice consumed fuel. No spent crystal remains to reclaim in addition to its FE.
+Unspent crystal energy stays separate from the output buffer. A fresh crystal is only consumed once its full yield fits into free buffer space (or once the buffer is empty for oversized data-pack fuels). Full output pauses and never consumes another crystal, while moving or reloading a valid generator preserves any already-started balance safely. A fuel reload does not reprice consumed fuel. No spent crystal remains to reclaim in addition to its FE.
 
 **Primal Cells and Primal Crystals are not fuel.** Packs may override or disable individual fuel entries via `data/rematter/rematter/crystal_fuel/*.json`.

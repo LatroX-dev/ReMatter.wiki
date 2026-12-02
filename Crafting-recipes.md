@@ -40,6 +40,16 @@ Produces 1 × 256M Matter Cell.
 
 Produces 1 × 4M Matter Cell.
 
+## 4M Primal Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Netherite Sheath | Primal Matrix Core | Netherite Sheath |
+| 1M Primal Cell | Cell Housing | 1M Primal Cell |
+| Primal Crystal | Netherite Sheath | Primal Crystal |
+
+Produces 1 × 4M Primal Cell.
+
 ## 64M Matter Cell
 
 | Left | Center | Right |
@@ -60,6 +70,16 @@ Produces 1 × 64M Matter Cell.
 
 Produces 1 × Analyzer.
 
+## Anchor Upgrade
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Structural Bars | Blue Matrix Crystal | Structural Bars |
+| Optical Circuit | Control Circuit | Optical Circuit |
+| Ender Conductor | Blue Matrix Crystal | Ender Conductor |
+
+Produces 1 × Anchor Upgrade.
+
 ## Atmospheric Collector
 
 | Left | Center | Right |
@@ -69,6 +89,16 @@ Produces 1 × Analyzer.
 | Structural Bars | Machine Frame | Structural Bars |
 
 Produces 1 × Atmospheric Collector.
+
+## Bore Core
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rhevon Ingot | Diamond Lattice | Rhevon Ingot |
+| Diamond Lattice | Structural Bars | Diamond Lattice |
+| Copper Ingot | — | Copper Ingot |
+
+Produces 1 × Bore Core.
 
 ## Cell Housing
 
@@ -155,7 +185,7 @@ Produces 4 × Control Circuit.
 | Left | Center | Right |
 | --- | --- | --- |
 | — | Ember Matrix Crystal | — |
-| Block of Copper | Machine Frame | Block of Copper |
+| Copper Block | Machine Frame | Copper Block |
 | Structural Bars | Control Circuit | Structural Bars |
 
 Produces 1 × Crystal Generator.
@@ -169,6 +199,46 @@ Produces 1 × Crystal Generator.
 | Machine Frame | Structural Bars | Machine Frame |
 
 Produces 1 × Decomposer.
+
+## Decomposer Reactor Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Virelite Ceramic | Reactor Glass |
+| Optical Circuit | Matrix Cluster | Optical Circuit |
+| Netherite Sheath | Copper Matrix Crystal | Netherite Sheath |
+
+Produces 1 × Decomposer Reactor Controller.
+
+## Deep-Core Extractor
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Structural Bars | Mint Matrix Crystal | Structural Bars |
+| Bore Core | Control Circuit | Bore Core |
+| Diamond Lattice | Machine Frame | Diamond Lattice |
+
+Produces 1 × Deep-Core Extractor.
+
+## Dimensional Card
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ender Conductor | Primal Crystal | Ender Conductor |
+| Optical Circuit | Netherite Sheath | Optical Circuit |
+| Wireless Booster | Blue Matrix Crystal | Wireless Booster |
+
+Produces 1 × Dimensional Card.
+
+## Dimensional Entangled Link
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ender Conductor | Blue Matrix Crystal | Ender Conductor |
+| Resonant Matter Cable | Entangled Link | Resonant Matter Cable |
+| Optical Circuit | Netherite Sheath | Optical Circuit |
+
+Produces 2 × Dimensional Entangled Link.
 
 ## Efficiency Upgrade
 
@@ -200,6 +270,116 @@ Produces 1 × Energy Core.
 
 Produces 1 × Energy Cube.
 
+## Energy Matrix Casing
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rhevon Ingot | Structural Bars | Rhevon Ingot |
+| Energy Core | Ember Matrix Crystal | Energy Core |
+| Rhevon Ingot | Structural Bars | Rhevon Ingot |
+
+Produces 4 × Energy Matrix Casing.
+
+## Energy Matrix Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rhevon Ingot | Matter Cable | Rhevon Ingot |
+| Ember Matrix Crystal | Energy Cube | Ember Matrix Crystal |
+| Rhevon Ingot | Energy Core | Rhevon Ingot |
+
+Produces 1 × Energy Matrix Cell.
+
+## Energy Matrix Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ember Matrix Crystal | Resonant Energy Cube | Ember Matrix Crystal |
+| Energy Core | Machine Frame | Energy Core |
+| Blue Matrix Crystal | Optical Circuit | Blue Matrix Crystal |
+
+Produces 1 × Energy Matrix Controller.
+
+## Energy Matrix Glass
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Glass | Rhevon Ingot | Glass |
+| Energy Core | Ember Matrix Crystal | Energy Core |
+| Glass | Rhevon Ingot | Glass |
+
+Produces 4 × Energy Matrix Glass.
+
+## Energy Matrix Port
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Energy Matrix Casing | Ember Matrix Crystal | Energy Matrix Casing |
+| Blue Matrix Crystal | Energy Core | Blue Matrix Crystal |
+| Energy Matrix Casing | Ember Matrix Crystal | Energy Matrix Casing |
+
+Produces 2 × Energy Matrix Port.
+
+## Energy Matrix Provider
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rhevon Ingot | Matter Cable | Rhevon Ingot |
+| Blue Matrix Crystal | Energy Core | Blue Matrix Crystal |
+| Rhevon Ingot | Control Circuit | Rhevon Ingot |
+
+Produces 1 × Energy Matrix Provider.
+
+## Energy Reactor Casing
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Casing | Netherite Sheath | Reactor Casing |
+| Ember Matrix Crystal | Amber Matrix Crystal | Ember Matrix Crystal |
+| Reactor Casing | Netherite Sheath | Reactor Casing |
+
+Produces 4 × Energy Reactor Casing.
+
+## Energy Reactor Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ember Matrix Crystal | Amber Matrix Crystal | Ember Matrix Crystal |
+| Energy Core | Machine Frame | Energy Core |
+| Netherite Sheath | Optical Circuit | Netherite Sheath |
+
+Produces 1 × Energy Reactor Controller.
+
+## Energy Reactor Glass
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Netherite Sheath | Reactor Glass |
+| Ember Matrix Crystal | Amber Matrix Crystal | Ember Matrix Crystal |
+| Reactor Glass | Netherite Sheath | Reactor Glass |
+
+Produces 4 × Energy Reactor Glass.
+
+## Energy Reactor Port
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Energy Reactor Casing | Machine Port | Energy Reactor Casing |
+| Ember Matrix Crystal | Amber Matrix Crystal | Ember Matrix Crystal |
+| Energy Reactor Casing | Machine Port | Energy Reactor Casing |
+
+Produces 2 × Energy Reactor Port.
+
+## Enrichment Upgrade
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Structural Bars | Control Circuit | Structural Bars |
+| Rhevon Ingot | Copper Matrix Crystal | Rhevon Ingot |
+| Structural Bars | Silith | Structural Bars |
+
+Produces 1 × Enrichment Upgrade.
+
 ## Entangled Link
 
 | Left | Center | Right |
@@ -209,6 +389,16 @@ Produces 1 × Energy Cube.
 | Primal Crystal | Netherite Sheath | Primal Crystal |
 
 Produces 2 × Entangled Link.
+
+## Extraction Focus Upgrade
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rhevon Ingot | Mint Matrix Crystal | Rhevon Ingot |
+| Optical Circuit | Control Circuit | Optical Circuit |
+| Rhevon Ingot | Diamond Lattice | Rhevon Ingot |
+
+Produces 1 × Extraction Focus Upgrade.
 
 ## Field Stabilizer
 
@@ -240,26 +430,6 @@ Produces 1 × Hand Preparator.
 
 Produces 1 × Industrial Crystal Generator.
 
-## Industrial Decomposer Controller
-
-| Left | Center | Right |
-| --- | --- | --- |
-| Reactor Glass | Virelite Ceramic | Reactor Glass |
-| Optical Circuit | Matrix Cluster | Optical Circuit |
-| Netherite Sheath | Copper Matrix Crystal | Netherite Sheath |
-
-Produces 1 × Industrial Decomposer Controller.
-
-## Industrial Synthesizer Controller
-
-| Left | Center | Right |
-| --- | --- | --- |
-| Reactor Glass | Pressure Module | Reactor Glass |
-| Optical Circuit | Matrix Cluster | Optical Circuit |
-| Netherite Sheath | Leaf Matrix Crystal | Netherite Sheath |
-
-Produces 1 × Industrial Synthesizer Controller.
-
 ## Machine Frame
 
 | Left | Center | Right |
@@ -280,12 +450,32 @@ Produces 4 × Machine Frame.
 
 Produces 2 × Machine Port.
 
+## Mass Compression Upgrade
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Netherite Sheath | Diamond Lattice | Netherite Sheath |
+| Optical Circuit | Pressure Module | Optical Circuit |
+| Netherite Sheath | Structural Bars | Netherite Sheath |
+
+Produces 1 × Mass Compression Upgrade.
+
 ## Material Preparator
 
 | Left | Center | Right |
 | --- | --- | --- |
 | Amber Matrix Crystal | Structural Bars | Amber Matrix Crystal |
-| Structural Bars | Ingredient Type': 'Rematter:Empty Machine'} | Structural Bars |
+| Structural Bars | Control Circuit | Structural Bars |
+| Machine Frame | Control Circuit | Machine Frame |
+
+Produces 1 × Material Preparator.
+
+## Material Preparator (from Hand Preparator)
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Amber Matrix Crystal | Structural Bars | Amber Matrix Crystal |
+| Structural Bars | Empty Hand Preparator | Structural Bars |
 | Control Circuit | — | Control Circuit |
 
 Produces 1 × Material Preparator.
@@ -319,6 +509,16 @@ Produces 1 × Matrix Cluster.
 | Structural Bars | Structural Bars | Structural Bars |
 
 Produces 12 × Matter Cable.
+
+## Matter Cable Relay
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Redstone Dust | — |
+| Control Circuit | Blue Matrix Crystal | Control Circuit |
+| Matter Cable | Machine Frame | Matter Cable |
+
+Produces 1 × Matter Cable Relay.
 
 ## Matter Drive
 
@@ -379,6 +579,26 @@ Produces 1 × Network Interface.
 | Glass | Lumivex Ingot | Glass |
 
 Produces 2 × Optical Circuit.
+
+## Particle Emitter
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Lumivex Ingot | Particle Resonator | Lumivex Ingot |
+| Ender Conductor | Ember Matrix Crystal | Ender Conductor |
+| Netherite Sheath | Machine Frame | Netherite Sheath |
+
+Produces 1 × Particle Emitter.
+
+## Particle Resonator
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ender Conductor | Netherite Sheath | Ender Conductor |
+| Violet Matrix Crystal | Optical Circuit | Violet Matrix Crystal |
+| Ember Matrix Crystal | Ender Conductor | Ember Matrix Crystal |
+
+Produces 1 × Particle Resonator.
 
 ## Phase Filter
 
@@ -460,6 +680,16 @@ Produces 1 × Primal Cell 256k.
 
 Produces 1 × Primal Cell 64k.
 
+## Primal Condenser Core
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Primal Matrix Core | Reactor Glass |
+| Violet Matrix Crystal | Primal Crystal | Violet Matrix Crystal |
+| Netherite Sheath | Machine Frame | Netherite Sheath |
+
+Produces 1 × Primal Condenser Core.
+
 ## Primal Converter
 
 | Left | Center | Right |
@@ -469,6 +699,88 @@ Produces 1 × Primal Cell 64k.
 | Diamond Lattice | Netherite Sheath | Diamond Lattice |
 
 Produces 1 × Primal Converter.
+
+## Primal Energy Cube
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Energy Core | Resonant Matter Cable | Energy Core |
+| Primal Matrix Core | Resonant Energy Cube | Primal Matrix Core |
+| Particle Resonator | Violet Matrix Crystal | Particle Resonator |
+
+Upgrading preserves stored FE, side configuration, and docked Charge/Discharge items.
+
+Produces 1 × Primal Energy Cube.
+
+## Primal Energy Matrix Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Primal Matrix Core | Resonant Matter Cable | Primal Matrix Core |
+| Ember Matrix Crystal | Primal Energy Cube | Ember Matrix Crystal |
+| Violet Matrix Crystal | Energy Core | Violet Matrix Crystal |
+
+Produces 1 × Primal Energy Matrix Cell.
+
+## Primal Energy Matrix Provider
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Primal Matrix Core | Resonant Matter Cable | Primal Matrix Core |
+| Blue Matrix Crystal | Energy Core | Blue Matrix Crystal |
+| Violet Matrix Crystal | Particle Resonator | Violet Matrix Crystal |
+
+Produces 1 × Primal Energy Matrix Provider.
+
+## Primal Machine Port
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Primal Reactor Casing | Transmutation Machine Port | Primal Reactor Casing |
+| Violet Matrix Crystal | Primal Crystal | Violet Matrix Crystal |
+| Primal Reactor Casing | Transmutation Machine Port | Primal Reactor Casing |
+
+Produces 2 × Primal Machine Port.
+
+## Primal Matrix Core
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Netherite Sheath | Primal Crystal | Netherite Sheath |
+| Primal Crystal | Particle Resonator | Primal Crystal |
+| Netherite Sheath | Primal Crystal | Netherite Sheath |
+
+Produces 1 × Primal Matrix Core.
+
+## Primal Reactor Casing
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Transmutation Reactor Casing | Netherite Sheath | Transmutation Reactor Casing |
+| Violet Matrix Crystal | Primal Crystal | Violet Matrix Crystal |
+| Transmutation Reactor Casing | Netherite Sheath | Transmutation Reactor Casing |
+
+Produces 4 × Primal Reactor Casing.
+
+## Primal Reactor Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Violet Matrix Crystal | Primal Matrix Core | Violet Matrix Crystal |
+| Primal Crystal | Machine Frame | Primal Crystal |
+| Netherite Sheath | Optical Circuit | Netherite Sheath |
+
+Produces 1 × Primal Reactor Controller.
+
+## Primal Reactor Glass
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Transmutation Reactor Glass | Netherite Sheath | Transmutation Reactor Glass |
+| Violet Matrix Crystal | Primal Crystal | Violet Matrix Crystal |
+| Transmutation Reactor Glass | Netherite Sheath | Transmutation Reactor Glass |
+
+Produces 4 × Primal Reactor Glass.
 
 ## Reaction Focus
 
@@ -490,6 +802,16 @@ Produces 1 × Reaction Focus.
 
 Produces 8 × Reactor Casing.
 
+## Reactor Fuel Core
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ember Matrix Crystal | Energy Core | Ember Matrix Crystal |
+| Diamond Lattice | Ender Conductor | Diamond Lattice |
+| Netherite Sheath | Machine Frame | Netherite Sheath |
+
+Produces 1 × Reactor Fuel Core.
+
 ## Reactor Glass
 
 | Left | Center | Right |
@@ -500,6 +822,16 @@ Produces 8 × Reactor Casing.
 
 Produces 4 × Reactor Glass.
 
+## Reactor Induction Coil
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Resonant Matter Cable | Blue Matrix Crystal | Resonant Matter Cable |
+| Ender Conductor | Energy Core | Ender Conductor |
+| Diamond Lattice | Machine Frame | Diamond Lattice |
+
+Produces 1 × Reactor Induction Coil.
+
 ## Reinforced Energy Cube
 
 | Left | Center | Right |
@@ -508,7 +840,29 @@ Produces 4 × Reactor Glass.
 | Lumivex Ingot | Energy Cube | Lumivex Ingot |
 | Optical Circuit | Ender Conductor | Optical Circuit |
 
-Produces 1 × Reinforced Energy Cube. Preserves stored FE, side settings and Charge/Discharge items from the previous Energy Cube tier.
+Upgrading preserves stored FE, side configuration, and docked Charge/Discharge items.
+
+Produces 1 × Reinforced Energy Cube.
+
+## Reinforced Energy Matrix Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Lumivex Ingot | Reinforced Matter Cable | Lumivex Ingot |
+| Ember Matrix Crystal | Reinforced Energy Cube | Ember Matrix Crystal |
+| Optical Circuit | Energy Core | Optical Circuit |
+
+Produces 1 × Reinforced Energy Matrix Cell.
+
+## Reinforced Energy Matrix Provider
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Lumivex Ingot | Reinforced Matter Cable | Lumivex Ingot |
+| Blue Matrix Crystal | Energy Core | Blue Matrix Crystal |
+| Ender Conductor | Optical Circuit | Ender Conductor |
+
+Produces 1 × Reinforced Energy Matrix Provider.
 
 ## Reinforced Matter Cable
 
@@ -548,7 +902,29 @@ Produces 1 × Resonance Cutter.
 | Netherite Sheath | Reinforced Energy Cube | Netherite Sheath |
 | Diamond Lattice | Matrix Cluster | Diamond Lattice |
 
-Produces 1 × Resonant Energy Cube. Preserves stored FE, side settings and Charge/Discharge items from the previous Energy Cube tier.
+Upgrading preserves stored FE, side configuration, and docked Charge/Discharge items.
+
+Produces 1 × Resonant Energy Cube.
+
+## Resonant Energy Matrix Cell
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Netherite Sheath | Resonant Matter Cable | Netherite Sheath |
+| Ember Matrix Crystal | Resonant Energy Cube | Ember Matrix Crystal |
+| Diamond Lattice | Energy Core | Diamond Lattice |
+
+Produces 1 × Resonant Energy Matrix Cell.
+
+## Resonant Energy Matrix Provider
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Netherite Sheath | Resonant Matter Cable | Netherite Sheath |
+| Blue Matrix Crystal | Energy Core | Blue Matrix Crystal |
+| Diamond Lattice | Matrix Cluster | Diamond Lattice |
+
+Produces 1 × Resonant Energy Matrix Provider.
 
 ## Resonant Matter Cable
 
@@ -560,6 +936,16 @@ Produces 1 × Resonant Energy Cube. Preserves stored FE, side settings and Charg
 
 Produces 8 × Resonant Matter Cable.
 
+## Security Card
+
+| Left | Center | Right |
+| --- | --- | --- |
+| — | Structural Bars | — |
+| Rhevon Ingot | Control Circuit | Rhevon Ingot |
+| — | Iron Ingot | — |
+
+Produces 1 × Security Card.
+
 ## Sinter Furnace
 
 | Left | Center | Right |
@@ -569,6 +955,16 @@ Produces 8 × Resonant Matter Cable.
 | Structural Bars | Machine Frame | Structural Bars |
 
 Produces 1 × Sinter Furnace.
+
+## Spatial Anchor
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Ender Conductor | Blue Matrix Crystal | Ender Conductor |
+| Machine Frame | Anchor Upgrade | Machine Frame |
+| Rhevon Ingot | Energy Core | Rhevon Ingot |
+
+Produces 1 × Spatial Anchor.
 
 ## Spectrometer Lens
 
@@ -599,6 +995,56 @@ Produces 1 × Speed Upgrade.
 | Iron Ingot | Iron Ingot | Iron Ingot |
 
 Produces 12 × Structural Bars.
+
+## Synthesizer Reactor Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Pressure Module | Reactor Glass |
+| Optical Circuit | Matrix Cluster | Optical Circuit |
+| Netherite Sheath | Leaf Matrix Crystal | Netherite Sheath |
+
+Produces 1 × Synthesizer Reactor Controller.
+
+## Transmutation Machine Port
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Transmutation Reactor Casing | Ember Matrix Crystal | Transmutation Reactor Casing |
+| Violet Matrix Crystal | Machine Port | Ember Matrix Crystal |
+| Transmutation Reactor Casing | Machine Port | Transmutation Reactor Casing |
+
+Produces 2 × Transmutation Machine Port.
+
+## Transmutation Reactor Casing
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Casing | Netherite Sheath | Reactor Casing |
+| Violet Matrix Crystal | Lumivex Ingot | Ember Matrix Crystal |
+| Reactor Casing | Netherite Sheath | Reactor Casing |
+
+Produces 4 × Transmutation Reactor Casing.
+
+## Transmutation Reactor Controller
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Violet Matrix Crystal | Particle Resonator | Violet Matrix Crystal |
+| Ember Matrix Crystal | Machine Frame | Ember Matrix Crystal |
+| Netherite Sheath | Optical Circuit | Netherite Sheath |
+
+Produces 1 × Transmutation Reactor Controller.
+
+## Transmutation Reactor Glass
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Reactor Glass | Netherite Sheath | Reactor Glass |
+| Violet Matrix Crystal | — | Ember Matrix Crystal |
+| Reactor Glass | Netherite Sheath | Reactor Glass |
+
+Produces 4 × Transmutation Reactor Glass.
 
 ## Void Matter Cell
 
@@ -639,3 +1085,18 @@ Produces 2 × Wireless Booster.
 | Optical Circuit | Energy Core | Optical Circuit |
 
 Produces 1 × Wireless Matter Terminal.
+
+## Smelting and blasting
+
+| Input | Output | Method | Time |
+| --- | --- | --- | --- |
+| Copper Dust | Copper Ingot | Blasting | 5 s |
+| Copper Dust | Copper Ingot | Smelting | 10 s |
+| Gold Dust | Gold Ingot | Blasting | 5 s |
+| Gold Dust | Gold Ingot | Smelting | 10 s |
+| Iron Dust | Iron Ingot | Blasting | 5 s |
+| Iron Dust | Iron Ingot | Smelting | 10 s |
+| Lumivex | Lumivex Ingot | Blasting | 5 s |
+| Lumivex | Lumivex Ingot | Smelting | 10 s |
+| Rhevon | Rhevon Ingot | Blasting | 5 s |
+| Rhevon | Rhevon Ingot | Smelting | 10 s |
