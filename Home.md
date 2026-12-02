@@ -15,7 +15,7 @@ Want to keep a rare sample? The Analyzer spends FE to learn its family and retur
 | I want to… | Start here |
 | --- | --- |
 | Keep supplies of steel, bronze, silicon, tech alloys, or lava | [Production routes](https://github.com/LatroX-dev/ReMatter/wiki/Production-routes) · [Materials and phases](https://github.com/LatroX-dev/ReMatter/wiki/Materials-and-phases) |
-| Multiply raw ores and mineral ores cleanly or with `O₂` / `HCl` / `H₂SO₄` | [Ore enrichment and leaching](https://github.com/LatroX-dev/ReMatter/wiki/Ore-enrichment-and-leaching) |
+| Multiply raw ores and mineral ores mechanically or leach in the Industrial Decomposer (`O₂` / `HCl` / `H₂SO₄`) | [Ore enrichment and leaching](https://github.com/LatroX-dev/ReMatter/wiki/Ore-enrichment-and-leaching) |
 | Split water into hydrogen and oxygen, or collect gas from the atmosphere | [Water and gases](https://github.com/LatroX-dev/ReMatter/wiki/Water-and-gases) · [Chemical processes](https://github.com/LatroX-dev/ReMatter/wiki/Chemical-processes) |
 | Share Cells, queue batches, use Relays/Reserves, or connect AE2/RS | [Matter storage and automation](https://github.com/LatroX-dev/ReMatter/wiki/Matter-storage-and-automation) · [Matter Cable Relays and Reserves](https://github.com/LatroX-dev/ReMatter/wiki/Matter-Cable-Relays-and-Reserves) |
 | Bridge dimensions, load chunks, rename devices, or configure team security | [Entangled Links](https://github.com/LatroX-dev/ReMatter/wiki/Entangled-Links) · [Chunkloading and Security](https://github.com/LatroX-dev/ReMatter/wiki/Chunkloading-and-Security) |

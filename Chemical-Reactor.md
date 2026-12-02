@@ -86,7 +86,7 @@ Open any industrial controller's **Settings → Structure** panel (across standa
 
 Swap the front controller for an **Industrial Decomposer Controller** (Copper crystal) or **Industrial Synthesizer Controller** (Leaf crystal) using the same `3×4×3`–`9×9×9` shell with at least one Field Stabilizer and one Reaction Focus. Both run at **2× base speed** and accept up to **4× Speed**, **4× Efficiency**, and **3× Parallel** upgrades (up to **80×** total throughput across 4 concurrent lanes).
 
-- **Industrial Decomposer:** Also provides a dedicated **Enrichment Upgrade** slot and supports **Field ≥ 4 `HCl`** and **Field ≥ 8 `H₂SO₄`** leaching up to **5×** yield plus trace byproducts ([Ore enrichment and leaching](https://github.com/LatroX-dev/ReMatter/wiki/Ore-enrichment-and-leaching)).
+- **Industrial Decomposer:** Also provides a dedicated **Enrichment Upgrade** slot and supports optional **`O₂`**, **Field ≥ 4 `HCl`**, and **Field ≥ 8 `H₂SO₄`** leaching (**Off** by default) up to **5×** yield plus trace byproducts ([Ore enrichment and leaching](https://github.com/LatroX-dev/ReMatter/wiki/Ore-enrichment-and-leaching)).
 - **Industrial Synthesizer:** Includes Tier 2 crystallization pressure built in (making diamonds and diamond blocks across parallel lanes without using an upgrade slot) and routes **items, fluids, FE, and matter** through configured Machine Ports.
 
 All lanes share [one controller transfer budget](https://github.com/LatroX-dev/ReMatter/wiki/Cable-throughput); extra cables and ports do not add rates. For Energy, Transmutation, and Primal Reactors, see [Endgame Reactors](https://github.com/LatroX-dev/ReMatter/wiki/Endgame-Reactors).
